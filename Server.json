@@ -1,7 +1,16 @@
 {
 	"DevelopmentStatus": "1",
-	"UpdateNumber": "26.10.0",
+	"UpdateNumber": "26.11.0",
 	"Releases": [
+		{
+			"ReleaseNumber": "26.11.0",
+			"SupportStatus": "1",
+			"PackageHashes": [
+				"A6B1664C91E52589494E427B09CB025936A4EE07922104584725EADDE073BAF9",
+				"FBECEFE451ECD79F0BD09A7AB5917EC838F1DF65C77C1830EBB1C9B2171DEF39",
+				"507056DBA172CCCC0DDDE42CECF0C919CC7747A79BDC54FAF0582E5D601FAF71"
+			]
+		},
 		{
 			"ReleaseNumber": "26.10.0",
 			"SupportStatus": "1",
@@ -22,7 +31,7 @@
 		},
 		{
 			"ReleaseNumber": "26.08.0",
-			"SupportStatus": "1",
+			"SupportStatus": "0",
 			"PackageHashes": [
 				"4AB521B3FACE6A131CB3EF6321EE23A10CFE523294BCD9D51DCF3A1A2AD32776",
 				"9ACA8545C059B51A6675E087C51639EDD2FDD791183BD66262F0502E02460227",
