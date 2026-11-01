@@ -174,7 +174,7 @@ Embora o processo exija maior consumo de I/O e processamento devido à leitura e
 <details>
 <summary>Áudios</summary>
 
-- **Formatos Suportados:** `.raw`, `.wav`, `.aif`, `.aiff`, `.mp3`, `.aac`, `.wma`, `.m4a`
+- **Formatos Suportados:** `.wav`, `.aif`, `.aiff`, `.mp3`, `.aac`, `.wma`, `.m4a`, `.ogg`, `.opus`
 
 - **Formato de Conversão:** `FLAC` (Free Lossless Audio Codec) é um formato de compressão de áudio sem perda de qualidade, ideal para arquivamento e backups de arquivos de áudio. Ao contrário de formatos com perdas como MP3 ou AAC, o FLAC preserva todos os dados originais, garantindo fidelidade absoluta na reprodução. Sua compactação reduz significativamente o tamanho dos arquivos, sem comprometer a integridade do conteúdo. Por ser um formato aberto, gratuito e amplamente compatível com aplicativos e sistemas operacionais, o FLAC é a escolha perfeita para quem busca qualidade e eficiência no armazenamento de áudio. [Saiba mais][FLAC].
 
@@ -183,7 +183,7 @@ Embora o processo exija maior consumo de I/O e processamento devido à leitura e
 <details>
 <summary>Vídeos</summary>
 
-- **Formatos Suportados:** `.mov`, `.avi`, `.mpg`, `.wmv`, `.mp4`
+- **Formatos Suportados:** `.mov`, `.avi`, `.mpg`, `mpeg`, `.wmv`, `.mp4`, `.m4v`, `.3gp`, `.flv`
 
 - **Formato de Conversão:** `MKV` (Matroska Video) é um formato multimídia aberto e flexível que suporta múltiplas faixas de vídeo, áudio, legendas e metadados em um único arquivo. Essa versatilidade o torna ideal para arquivamento e distribuição de mídia em alta qualidade, mantendo compatibilidade com uma ampla gama de players e ferramentas de edição. Utilizado em conjunto com os codecs **VP9** (vídeo) e **FLAC** (áudio), garante alta eficiência de compressão sem perdas visuais e sonoras. O VP9 proporciona excelente relação entre qualidade e tamanho de arquivo em vídeos de alta definição, enquanto o FLAC assegura fidelidade absoluta na reprodução do áudio. Essa combinação oferece uma solução moderna, gratuita e livre de royalties, equilibrando desempenho, qualidade e acessibilidade. [Saiba mais][MKV].
 
